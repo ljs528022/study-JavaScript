@@ -1,0 +1,257 @@
+html, body, div, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, address, big, cite, code, del, dfn, em, font, img, ins, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, ul, ol, li, dl, dt, dd, table, caption, tbody, tfoot, thead, tr, th, td, fieldset, form, label, legend, input, button, textarea, select {
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    list-style: none;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    padding: 0;
+    font-size: 1em;
+}
+
+a {
+    text-decoration: none;
+}
+
+#container {
+    width: 100%;
+    min-width: 1280px;
+
+    position: relative;
+    margin: 0 auto;
+    margin-top: 20px;
+    min-height: 300px;
+}
+
+#content {
+    position: relative;
+    z-index: 1;
+}
+
+.slide-container {
+    width: 1280px;
+    position: relative;
+    margin: 0 auto;
+
+    line-height: normal;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.slide-wrapper {
+    position: relative;
+    width: 11,520px;
+    height: 100%;
+    z-index: 1;
+    display: flex;
+    /* box-sizing: content-box; */
+}
+
+.slide-content {
+    /* z-index: 1; */
+    margin-right: 4px;
+    width: 1280px;
+    height: 375px;
+    flex: 0 0 1280px;
+    display: flex;
+    gap: 4px;
+}
+
+.slide-col {
+
+}
+
+.slide-imglink {
+    display: block;
+    position: relative;
+    width: 424px;
+    height: 100%;
+    background-color: #00000008;
+}
+
+.imglink-text {
+    position: absolute;
+    inset: auto 28px 28px;
+    z-index: 10;
+    color: #ffffff;
+}
+
+.imglink-text-title {
+    font-weight: bold;
+    font-size: 24px;
+
+}
+
+.imglink-text-title span {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    word-break: break-all;
+}
+
+.imglink-text-subtitle {
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.imglink-text-subtitle span {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    word-break: break-all;
+}
+
+.slide-imglink::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.slide-ctls {
+    width: 1280px;
+    margin: auto;
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.slide-ctls-progressbar {
+    flex: 1;
+    height: 2px;
+    background-color: #e5e5e5;
+    position: relative;
+    margin-right: 14px;
+}
+
+.slide-ctls-progressbar-fill {
+    background: #222222;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transform-origin: left top;
+}
+
+.slide-ctls-btn-auto {
+    display: block;
+    height: 28px;
+    padding: 3px;
+    border: 1px solid #e5e5e5;
+    box-sizing: border-box;
+}
+
+.slide-ctls-btn-auto img {
+    src: "data:image/svg+xml;charset=utf8,%3csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill='rgb%28207%2C207%2C207%29' d='M9.168 3.372h-1.2v17.148h1.2v-17.148z'%3e%3c/path%3e %3cpath fill='rgb%28207%2C207%2C207%29' d='M16.032 3.372h-1.2v17.148h1.2v-17.148z'%3e%3c/path%3e %3c/svg%3e";
+    display: inline-block;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+}
+
+.slide-ctls-btn-auto img:hover {
+    src: "data:image/svg+xml;charset=utf8,%3csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill='rgb%2834%2C34%2C34%29' d='M9.168 3.372h-1.2v17.148h1.2v-17.148z'%3e%3c/path%3e %3cpath fill='rgb%2834%2C34%2C34%29' d='M16.032 3.372h-1.2v17.148h1.2v-17.148z'%3e%3c/path%3e %3c/svg%3e";
+}
+
+.blind::before {
+    display: block;
+    width: 0;
+    height: 0;
+    font-size: 0;
+    content: " ";
+}
+
+.blind {
+    overflow: hidden;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    line-height: 0;
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-all;
+    clip: rect(0, 0, 0, 0);
+}
+
+.slide-ctls-tooltip-open {
+    display: block;
+    height: 28px;
+    padding: 3px;
+    border: 1px solid #e5e5e5;
+    box-sizing: border-box;
+}
+
+.slide-ctls-tooltip-open::after {
+    content: "";
+    background-image: url("data:image/svg+xml;charset=utf8,%3csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill='rgb%28207%2C207%2C207%29' d='M3.6 6v14.4h14.4v-2.4h2.4v-14.4h-14.4v2.4h-2.4zM19.2 16.8h-12v-12h12v12zM6 7.2v10.8h10.8v1.2h-12v-12h1.2z'%3e%3c/path%3e %3c/svg%3e");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+}
+
+.slide-ctls-page-btn {
+    display: block;
+    height: 28px;
+    padding: 3px;
+    border: 1px solid #e5e5e5;
+    box-sizing: border-box;
+}
+
+.slide-ctls-page-btn.prev::after {
+    content: "";
+    background-image: url("data:image/svg+xml;charset=utf8,%3csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill='rgb%28207%2C207%2C207%29' d='M8.049 12l7.376-7.376-0.849-0.849-8.224 8.224 8.224 8.224 0.849-0.849-7.376-7.376z'%3e%3c/path%3e %3c/svg%3e");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+}
+
+.slide-ctls-page-btn.next::after {
+    content: "";
+    background-image: url("data:image/svg+xml;charset=utf8,%3csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill='rgb%28207%2C207%2C207%29' d='M15.951 12l-7.376-7.376 0.849-0.849 8.224 8.224-8.224 8.224-0.849-0.849 7.376-7.376z'%3e%3c/path%3e %3c/svg%3e");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+}
+
+.slide-ctls-pager {
+    margin: 0 4px;
+    display: flex;
+    gap: 2px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #777777;
+}
+
+.slide-page-current {
+    color: #222222;
+}
+

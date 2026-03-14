@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>클래스 이름 선택 실습</title>
+</head>
+<body>
+    <ul>
+        <li class="car" id="ferrari">페라리</li>
+        <li class="car">람보르기니</li>
+        <li class="car">벤츠</li>
+    </ul>
+</body>
+<script>
+    HTMLCollection.prototype.forEach = Array.prototype.forEach;
+    // 자동차 중 페라리만 빨간색 글자로 설정하고,
+    // 나머지 자동차는 글자 크기를 20px로 설정한다.
+    // css: font-size, js: fontSize
+    const cars = document.getElementsByClassName("car");
+
+    cars.forEach((car) => {
+        let condition = car.id === 'ferrari';
+        car.style[condition ? "color" : "fontSize"] = condition ? "red" : "20px";
+    });
+
+    // cars.forEach((car, i) => {
+    //     i === 0 ? car.style.color = "red" : car.style.fontSize = "20px";
+        
+    //     // 안 배웠으니 보류
+    //     // console.log(car.innerHTML);
+    //     // car.innerHTML === "페라리" ? car.style.color = "red" : car.style.fontSize = "20px";
+    // })
+</script>
+</html>

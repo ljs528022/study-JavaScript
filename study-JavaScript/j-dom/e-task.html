@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./e-task.css">
+</head>
+<body>
+    <div class="table-wrapper">
+        <h2>요금표</h2>
+        <table style="width: 300px;">
+            <thead>
+                <tr>
+                    <th style="width: 110px;">구분</th>
+                    <th>요금</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>아동</td>
+                    <td>무료</td>
+                </tr>
+                <tr>
+                    <td>청소년</td>
+                    <td>2000원</td>
+                </tr>
+                <tr>
+                    <td>성인</td>
+                    <td>5000원</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <fieldset>
+        <legend>구분</legend>    
+        <input type="text" id="input">
+        <button type="button" onclick="send()">확인</button>
+    </fieldset>
+</body>
+<script src="./e-task.js"></script>
+</html>
